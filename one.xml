@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv>
+  <channel id="onechamplive">
+    <display-name>One Championship Live at 7PM</display-name>
+    <icon src="https://cdn.onefc.com/wp-content/uploads/2026/09/261218-BKK-OFF183_TIC43-1800x1200px-1.jpg"/>
+  </channel>
+
+  <programme start="20261218190000 +0800" stop="20261218220000 +0800" channel="onechamplive">
+    <title>One Championship Live at 7PM</title>
+    <desc>ONE Championship live event, 7PM–10PM.</desc>
+  </programme>
+</tv>
