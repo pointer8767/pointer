@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
-  <channel id="onechamplive">
+  <channel id="onechamplive" tvg-id="onechamplive">
     <display-name>One Championship Live at 7PM</display-name>
     <icon src="https://cdn.onefc.com/wp-content/uploads/2026/09/261218-BKK-OFF183_TIC43-1800x1200px-1.jpg"/>
   </channel>
