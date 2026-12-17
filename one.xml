@@ -1,17 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv>
-  <channel id="onechamplive.tv">
-    <display-name>One Championship Live at 7PM</display-name>
+  <channel id="onechamplive">
+    <display-name lang="en">One Championship Live at 7PM</display-name>
     <icon src="https://cdn.onefc.com/wp-content/uploads/2026/09/261218-BKK-OFF183_TIC43-1800x1200px-1.jpg"/>
   </channel>
 
-  <programme start="20261218070000 +0800" stop="20261218190000 +0800" channel="onechamplive.tv">
-    <title lang="ms">Belum Live lagi, ni ulangan, tengok jam 7PM nanti</title>
-    <desc lang="ms">Siaran ulangan. Live bermula jam 7PM.</desc>
+  <programme start="20261217230000 +0000" stop="20261218110000 +0000" channel="onechamplive">
+    <title lang="en">Belum Live lagi, ni ulangan, tengok jam 7PM nanti</title>
+    <desc lang="en">Siaran ulangan. Live bermula jam 7PM.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://cdn.onefc.com/wp-content/uploads/2026/09/261218-BKK-OFF183_TIC43-1800x1200px-1.jpg"/>
   </programme>
 
-  <programme start="20261218190000 +0800" stop="20261218223000 +0800" channel="onechamplive.tv">
-    <title lang="ms">One Championship Live at 7PM</title>
-    <desc lang="ms">Siaran langsung ONE Championship, 7PM–10.30PM.</desc>
+  <programme start="20261218110000 +0000" stop="20261218143000 +0000" channel="onechamplive">
+    <title lang="en">One Championship Live at 7PM</title>
+    <desc lang="en">Siaran langsung ONE Championship.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://cdn.onefc.com/wp-content/uploads/2026/09/261218-BKK-OFF183_TIC43-1800x1200px-1.jpg"/>
   </programme>
 </tv>
