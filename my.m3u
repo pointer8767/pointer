@@ -1,10 +1,617 @@
 #EXTM3U
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/9CNUWleZWN9EGMZjvaSTcxmAAGg.jpg" group-title="▶ VOD KOREAN",BTS THE RETURN (2026)
-https://47247.ohflix.workers.dev/0:/x41/NewVersion5/baru52/BTS%20THE%20RETURN%202026-1-720.mp4
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tztql23n2UCoM76KyCSKoZxVUL1.jpg" group-title="▶ VOD KOREAN",BTS THE COMEBACK LIVE ARIRANG (2026)
-https://47247.ohflix.workers.dev/0:/x41/NewVersion5/baru52/BTS%20THE%20COMEBACK%20LIVE%20ARIRANG%202026-1-720.mp4
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/AjcHhagb6OVMgWoSi9GgUY9IvB0.jpg" group-title="▶ VOD KOREAN",Tristes Tropiques (2026)
-https://stream.playcdn.de/playlist/7dd535adce728a216925d777398f7842/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" group-title="Animation;Action;Adventure;Year 2026, United States" tvg-tmdb="1389765" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",Batman: Knightfall Part 2: Knightquest (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/batman-knightfall-part-2-knightquest-2026
+#EXTINF:-1 type="movie" group-title="Horror;Drama;Year 2024, Cambodia" tvg-tmdb="1256559" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/VFlBUjMzSc7oY4PzkR13Ge5yqH.jpg",Where Is My Head? (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/where-my-head-2024
+#EXTINF:-1 type="movie" group-title="Comedy;Action;Year 2026, India" tvg-tmdb="1375156" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/tvICKypVlW7Iio4KVs7NousbSKi.jpg",Udta Teer (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/udta-teer-2026
+#EXTINF:-1 type="movie" group-title="Crime;Action;Thriller;Year 2026, India" tvg-tmdb="1384528" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/ejzD11VnkLP0eQQkPhb2YuNv5GL.jpg",O.M: Operation Mole (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/om-operation-mole-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, Brazil" tvg-tmdb="1451022" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/eMDzNDggKdXby6cOfDBIeWFIvl0.jpg",Medley (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/medley-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Crime;Year 2026" tvg-tmdb="1852796" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/love-scam-aur-dhokha-sukesh-chandrashekhar-story-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, Sweden" tvg-tmdb="1481651" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/sk4FKDH3gPiEWQc9zvNbYIFV1VJ.jpg",What Lies Between Us (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/what-lies-between-us-2026
+#EXTINF:-1 type="movie" group-title="Horror;Comedy;Year 2026, Japan" tvg-tmdb="1616908" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/9qt3Vkm8a2q6CmEWAx5tz6gXDn2.jpg",AnyMart (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/anymart-2026
+#EXTINF:-1 type="movie" group-title="Comedy;Drama;Year 2026, India" tvg-tmdb="1505644" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",ENE Repeat (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/ene-repeat-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2022, Turkey" tvg-tmdb="1050164" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/imjiKefOPzr7HcoQKjA3eEPXXv0.jpg",Mother Elif (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/mother-elif-2022
+#EXTINF:-1 type="movie" group-title="Action;Drama;Year 2026, India" tvg-tmdb="1417487" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",Chor Nikal Ke Bhaga 2 (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/chor-nikal-ke-bhaga-2-2026
+#EXTINF:-1 type="movie" group-title="Drama;Thriller;Crime;Year 2026, United States" tvg-tmdb="1458099" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/zNh3rksFBTAGC426LBTwQlhehdB.jpg",The Only Living Pickpocket in New York (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/only-living-pickpocket-new-york-2026
+#EXTINF:-1 type="movie" group-title="Crime;Drama;Thriller;Year 2026, United States" tvg-tmdb="1812061" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg",True to the Game: Quadir's Redemption (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/true-game-quadirs-redemption-2026
+#EXTINF:-1 type="movie" group-title="Action;Drama;Year 2026, Taiwan" tvg-tmdb="1272405" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/ePp3zpFrhqR2qJFG0A5kShtBl8J.jpg",KungFu (International Cut) (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/kungfu-international-cut-2026
+#EXTINF:-1 type="movie" group-title="Action;Adventure;Fantasy;Year 2026, India" tvg-tmdb="656908" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",Ramayana: Rise of a Legend (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/ramayana-rise-legend-2026
+#EXTINF:-1 type="movie" group-title="Horror;Thriller;Year 2026, Thailand" tvg-tmdb="1536008" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/nltwSFWK9B5TdcARFovnOjUG4LK.jpg",Confessions of a Shaman (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/confessions-shaman-2026
+#EXTINF:-1 type="movie" group-title="Animation;Adventure;Drama;Romance;War;Science Fiction;Year 2004, Japan" tvg-tmdb="12924" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xlyJw6WmfLn378oz0ZmI0SYFoGb.jpg",The Place Promised in Our Early Days (2004)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/place-promised-early-days-2004
+#EXTINF:-1 type="movie" group-title="Animation;Drama;Fantasy;Romance;Year 2019, Japan" tvg-tmdb="568160" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg",Weathering with You (2019)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/weathering-with-you-tenki-no-ko-2019
+#EXTINF:-1 type="movie" group-title="Action;Thriller;Crime;Year 2026, South Korea" tvg-tmdb="1317410" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/AjcHhagb6OVMgWoSi9GgUY9IvB0.jpg",Tristes Tropiques (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/tristes-tropiques-2026
+#EXTINF:-1 type="movie" group-title="Science Fiction;Action;Adventure;Year 2026, United States" tvg-tmdb="1003596" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",Avengers: Doomsday (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/avengers-doomsday-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, United States" tvg-tmdb="1559982" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",Give Me Some Sugah (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/give-me-some-sugah-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Music;Year 2026, Japan" tvg-tmdb="1761050" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/pVFEnFA4IaR5cbexH4e4fyqJyYX.jpg",5 -Our Time as ARASHI- (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/5-our-time-as-arashi-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2026, United Kingdom" tvg-tmdb="1831555" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",A Deadly Affair: The Pamela Smart Story (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/deadly-affair-pamela-smart-story-2026
+#EXTINF:-1 type="movie" group-title="Drama;Comedy;Year 2026, United States" tvg-tmdb="1241052" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",Mouse (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/mouse-2026
+#EXTINF:-1 type="movie" group-title="Drama;Thriller;Year 2026, United States" tvg-tmdb="1408207" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",Zero A.D.: The Birth of Christ (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/zero-ad-birth-christ-2026
+#EXTINF:-1 type="movie" group-title="Crime;Thriller;Drama;Year 2026, United States" tvg-tmdb="1287520" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",November 1963 (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/november-1963-2026
+#EXTINF:-1 type="movie" group-title="Romance;Fantasy;Year 2026, United Kingdom" tvg-tmdb="1125822" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/2uifxB5QsZoxgy1keRHTXJh1rwt.jpg",Eternal Return (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/eternal-return-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, United States" tvg-tmdb="1569461" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/vLvH6OOiwu027KF0RXzwMOKHWaw.jpg",Take Me Home (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/take-me-home-2026
+#EXTINF:-1 type="movie" group-title="Action;Year 2026" tvg-tmdb="1824565" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/vlhN5gYHz9u4VGzDr9jcaZ2Nde7.jpg",As Good As Dead 2 (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/as-good-as-dead-2-2026
+#EXTINF:-1 type="movie" group-title="Drama;Crime;Year 2025, Brazil" tvg-tmdb="1043808" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/3BrcqOLQDp8WMCYb6kDdvqSTYnM.jpg",Vitoria (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/vitoria-2025
+#EXTINF:-1 type="movie" group-title="Horror;Mystery;Thriller;Year 2026" tvg-tmdb="1760638" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xyaTJOKBA1Npm6NCIgr09vvJn93.jpg",You Can't Leave (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/you-cant-leave-2026
+#EXTINF:-1 type="movie" group-title="Comedy;Thriller;Drama;Year 2026, India" tvg-tmdb="1445172" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/7EbyyzupVchdlo98HYHx1c17cKT.jpg",Dark Chocolate (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/dark-chocolate-2026
+#EXTINF:-1 type="movie" group-title="Horror;Thriller;Year 2026, United States" tvg-tmdb="1379486" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",Victorian Psycho (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/victorian-psycho-2026
+#EXTINF:-1 type="movie" group-title="Crime;Drama;Thriller;Year 2026, United States" tvg-tmdb="1381273" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",Paper Tiger (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/paper-tiger-2026
+#EXTINF:-1 type="movie" group-title="Drama;History;Romance;Year 2026, United States" tvg-tmdb="1461490" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",Hershey (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/hershey-2026
+#EXTINF:-1 type="movie" group-title="Drama;History;Year 2026, United States" tvg-tmdb="1286656" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",I Play Rocky (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/i-play-rocky-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2025, Argentina" tvg-tmdb="1301844" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/4UQ8qAtYeOrUQL3I44foCBfuwUl.jpg",Belén (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/belen-2025
+#EXTINF:-1 type="movie" group-title="Drama;Romance;Thriller;Year 2023, France" tvg-tmdb="988762" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/36wyM5ceCCIpu8lU88mxonYET71.jpg",A Place to Fight For (2023)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/place-fight-2023
+#EXTINF:-1 type="movie" group-title="Comedy;Drama;Year 2026, Italy" tvg-tmdb="1620662" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",The Champs (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/champs-2026
+#EXTINF:-1 type="movie" group-title="Horror;Mystery;Year 2025, United States" tvg-tmdb="1457131" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/zMF4OL7cvGTadQAy4vrZLFvvJ8G.jpg",Don't Follow Me (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/dont-follow-me-2025
+#EXTINF:-1 type="movie" group-title="Animation;Adventure;Family;Fantasy;Year 2019, France" tvg-tmdb="537655" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/tmSLN2bNCQ8fEex3rEw7GobJP3Z.jpg",The Bears' Famous Invasion of Sicily (2019)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/bears-famous-invasion-sicily-2019
+#EXTINF:-1 type="movie" group-title="Drama;Crime;Year 2026, Portugal" tvg-tmdb="1598323" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/vtZrZE34dJKJy5GUqodU08mj7RB.jpg",The Boatman (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/boatman-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, Jordan" tvg-tmdb="1517721" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/rm7wspdwng42kUldeC3y4DA2iQw.jpg",Sink (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/sink-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2026, United Kingdom" tvg-tmdb="1638280" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xAMl5jYNuY482LZxgejyUVXjBM0.jpg",Derek vs Derek (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/derek-vs-derek-2026
+#EXTINF:-1 type="movie" group-title="Drama;Comedy;Music;Year 2025, Finland" tvg-tmdb="1304527" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/oTuudvTMi9c2oPcCBervo2OwVyX.jpg",A Light That Never Goes Out (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/light-that-never-goes-out-2025
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, Brazil" tvg-tmdb="1511171" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/2JvQAcERn9q7kYDU9GEfsUpQP0A.jpg",Flywheel: Ignition of the Soul (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/flywheel-ignition-soul-2026
+#EXTINF:-1 type="movie" group-title="History;Drama;Year 2025, Canada" tvg-tmdb="1000432" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/eseIExk6NMLs3IRE86JZNayRKsS.jpg",Fanon (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/fanon-2025
+#EXTINF:-1 type="movie" group-title="Animation;Family;Comedy;Adventure;Fantasy;Year 2026, United States" tvg-tmdb="1595124" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",Steps (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/steps-2026
+#EXTINF:-1 type="movie" group-title="Horror;Year 2026, Thailand" tvg-tmdb="1419036" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/flWf8cNQrlw1PXXW7uzPZPGRDHx.jpg",Kijsada Paradise (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/paradise-2026
+#EXTINF:-1 type="movie" group-title="Horror;Year 2026, Thailand" tvg-tmdb="1736572" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/aD7L1GCNk9Rt6jUEDNJmw3uQLdK.jpg",Midnight Incense (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/midnight-incense-2026
+#EXTINF:-1 type="movie" group-title="Crime;Action;Comedy;Year 2021, Poland" tvg-tmdb="751163" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xp9FOFlt3Jx2W6gQs9n9ky1xI5f.jpg",Magnesium (2021)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/magnesium-2021
+#EXTINF:-1 type="movie" group-title="Comedy;Romance;Drama;Year 2026, United States" tvg-tmdb="1421977" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/e0qtdCm7TJGRfMv0tmdP8DsOy3U.jpg",Fantasy Life (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/fantasy-2026
+#EXTINF:-1 type="movie" group-title="Crime;Drama;Year 2026, India" tvg-tmdb="1215889" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/eAsR8oCZGCOqaxDVt0c0WrRFjrn.jpg",Daayra (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/daayra-2026
+#EXTINF:-1 type="movie" group-title="TV Movie;Comedy;Romance;Drama;Year 2023, Canada" tvg-tmdb="1180665" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/ggZsX97GTu47mhQ7jz04gAFcxAG.jpg",Christmas on Cherry Lane (2023)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/christmas-cherry-lane-2023
+#EXTINF:-1 type="movie" group-title="Mystery;Thriller;Crime;Year 2026, Spain" tvg-tmdb="1623160" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",Proxies (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/proxies-2026
+#EXTINF:-1 type="movie" group-title="Animation;Drama;Fantasy;Year 2022, Poland" tvg-tmdb="1004459" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/2W4FU9bU24kDcY5gy1txd8ujCbK.jpg",Slow Light (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/slow-light-2022
+#EXTINF:-1 type="movie" group-title="Comedy;Year 2026, United States" tvg-tmdb="1515392" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",Bad Day (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/bad-day-2026
+#EXTINF:-1 type="movie" group-title="Drama;Romance;Year 2026, United Kingdom" tvg-tmdb="1503762" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/ySkfsMQxSVokn5zYavQByFDrzsy.jpg",Sense and Sensibility (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/sense-sensibility-2026
+#EXTINF:-1 type="movie" group-title="Horror;Comedy;Year 2026, Finland" tvg-tmdb="1015887" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xe43Kvbi10VSMeOgqblZfldTqA7.jpg",Red Snow (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/red-snow-2026
+#EXTINF:-1 type="movie" group-title="Comedy;Crime;Year 2026, India" tvg-tmdb="1641520" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/3KrtkdQJa8QHnydwBOaaQ9oW3Lk.jpg",DNK (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/dnk-2026
+#EXTINF:-1 type="movie" group-title="Crime;Drama;Year 2026, India" tvg-tmdb="1081010" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xDmIlymL7XAmWQGlhppFlYhYGD8.jpg",Prahaar: The Untold Story of Ujjwal Nikam (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/prahaar-untold-story-ujjwal-nikam-2026
+#EXTINF:-1 type="movie" group-title="Action;Mystery;Thriller;Year 2026, India" tvg-tmdb="1655020" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",John Doe (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/john-doe-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, Switzerland" tvg-tmdb="1728711" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/qiNlarSJN9CnPoeGPuHTdN5dfq1.jpg",O Jacaré (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/o-jacare-2026
+#EXTINF:-1 type="movie" group-title="Mystery;Science Fiction;Horror;Year 2026, United States" tvg-tmdb="1599181" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/AngfVgLk5EngnbuFpISjvFJkYBz.jpg",Chronovisor (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/chronovisor-2026
+#EXTINF:-1 type="movie" group-title="Thriller;Crime;Year 2026, United States" tvg-tmdb="1749045" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/y5TZC4U9TUoei8tdPi39s2aKwzd.jpg",Jinx (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/jinx-2026
+#EXTINF:-1 type="movie" group-title="Music;Year 2024, Netherlands" tvg-tmdb="1297423" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/oG7fiq4buagTe5Aa24bt2jYcm60.jpg",Sabaton: The Tour to End All Tours (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/sabaton-tour-end-all-tours-2024
+#EXTINF:-1 type="movie" group-title="Action;Crime;Thriller;Year 2026, United States" tvg-tmdb="1437511" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",How to Rob a Bank (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/how-rob-bank-2026
+#EXTINF:-1 type="movie" group-title="Comedy;Crime;Drama;Year 2024, Argentina" tvg-tmdb="1104937" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/2CGm69ebTBnbqFZIT8cWSuRIb8S.jpg",Kill the Jockey (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/el-jockey-2024
+#EXTINF:-1 type="movie" group-title="Thriller;Mystery;Year 2025, Algeria" tvg-tmdb="1315245" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/dyf5AO7x4MBPDJzZjhHk3wwfKow.jpg",Algiers (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/algiers-2025
+#EXTINF:-1 type="movie" group-title="Mystery;Thriller;Year 2026, India" tvg-tmdb="1733518" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg",Bouma (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/bouma-2026
+#EXTINF:-1 type="movie" group-title="Action;Comedy;Year 2026, Sweden" tvg-tmdb="1625106" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",Permafrost (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/permafrost-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, Philippines" tvg-tmdb="1745759" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/9fqCmsSFdQEdB8CmQgcJrYiq3Cp.jpg",Life After You (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/life-after-you-2026
+#EXTINF:-1 type="movie" group-title="Drama;Romance;Year 2025, Italy" tvg-tmdb="1433339" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xveTFM80yTfN1lYQibdqQE0Kc8C.jpg",Three Goodbyes (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/three-goodbyes-2025
+#EXTINF:-1 type="movie" group-title="Mystery;Drama;Year 2026, South Korea" tvg-tmdb="1545057" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/1nTvycLI4XWz4cRmtOduN9XjAZ0.jpg",Final Interview (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/final-interview-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Animation;Year 2026, France" tvg-tmdb="1666700" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/qTiIhMhbE9i9LN4R9E1fCquW9c1.jpg",Che Guevara: The Last Companions (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/che-guevara-last-companions-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Drama;Year 2026, South Korea" tvg-tmdb="1009485" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/d1GN2LBqmtzMOmuF9QlU4poEm02.jpg",Whispers in May (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/whispers-may-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2024, China" tvg-tmdb="1305459" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/nV0ggublB3adZ7W7V9M7zKD30BD.jpg",The Sinking of the Lisbon Maru (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/sinking-lisbon-maru-2024
+#EXTINF:-1 type="movie" group-title="Drama;Year 2025" tvg-tmdb="1323095" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/aphYNul1VMOAzGHojE81RW98lC0.jpg",Fish Bone (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/fish-bone-2025
+#EXTINF:-1 type="movie" group-title="War;Romance;Music;Year 2026, United States" tvg-tmdb="1697911" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",Drummer Boy (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/drummer-boy-2026
+#EXTINF:-1 type="movie" group-title="Science Fiction;Action;Comedy;Year 2025, Hong Kong SAR China" tvg-tmdb="650524" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/m3YY0im3Y59VmiicgS0mfKVCdmb.jpg",Back to the Past (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/back-past-2025
+#EXTINF:-1 type="movie" group-title="Drama;Year 2024, China" tvg-tmdb="569903" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/2T7XlJIsBgAUTSqtgWj3IyGhkF.jpg",The Dream of the Red Chamber (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/dream-red-chamber-2024
+#EXTINF:-1 type="movie" group-title="History;Drama;Year 2026, China" tvg-tmdb="1305672" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/ozQe6oNmGHvwk2zdCQilMikUTBZ.jpg",I Know Who You Are (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/i-know-who-you-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2022, United Kingdom" tvg-tmdb="896572" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/uXFU9rEfp3loRrUX80j1xM0Pcjm.jpg",The Hermit of Treig (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/hermit-treig-2022
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2026, United States" tvg-tmdb="1755291" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",NAZA (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/naza-2026
+#EXTINF:-1 type="movie" group-title="Fantasy;Comedy;Year 2026, United Kingdom" tvg-tmdb="1643567" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",Ghosts: The Possession of Button House (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/ghosts-possession-button-house-2026
+#EXTINF:-1 type="movie" group-title="Thriller;Science Fiction;Comedy;Year 2026" tvg-tmdb="1479481" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/sHkkXROc8IVZ9vrVE4SWi6faQ8p.jpg",Terrestrial (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/terrestrial-2026
+#EXTINF:-1 type="movie" group-title="Science Fiction;Drama;Year 2026, United Kingdom" tvg-tmdb="858035" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",Klara and the Sun (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/klara-sun-2026
+#EXTINF:-1 type="movie" group-title="Comedy;Action;Crime;Year 2022, India" tvg-tmdb="715765" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/nuUtbT376pIhgTxJuEVGFx9sBvz.jpg",Bachchhan Paandey (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/bachchhan-paandey-2022
+#EXTINF:-1 type="movie" group-title="Family;Romance;Music;Year 2026, Vietnam" tvg-tmdb="1600162" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/cY1Lh6RUiPDhyEVPiSKveGPIlV8.jpg",A Little Dream of Me (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/little-dream-me-2026
+#EXTINF:-1 type="movie" group-title="Drama;Family;Year 2022, India" tvg-tmdb="774806" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/3PaISIVAwskxVRF47rFpKezk4FP.jpg",Toolsidas Junior (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/toolsidas-junior-2022
+#EXTINF:-1 type="movie" group-title="Horror;Thriller;Year 2026, United States" tvg-tmdb="1337187" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",The Designer (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/designer-2026
+#EXTINF:-1 type="movie" group-title="Fantasy;Comedy;Horror;Year 2026, India" tvg-tmdb="1451078" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/sXwVJJMIPB4duU1mWbagt5ikUtq.jpg",Raakaasa (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/raakaasa-2026
+#EXTINF:-1 type="movie" group-title="Crime;Drama;Year 2024, Hong Kong SAR China" tvg-tmdb="1178574" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/iW2mkxc81nNQTAHkgzRUtWnT2jD.jpg",Papa (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/papa-2024
+#EXTINF:-1 type="movie" group-title="Drama;Year 2021, Japan" tvg-tmdb="847328" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/8pCk6aBOoBVDScv1u6cTPAefXMY.jpg",My Father's Tracks (2021)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/my-fathers-tracks-2021
+#EXTINF:-1 type="movie" group-title="Romance;Comedy;Year 2026, South Korea" tvg-tmdb="863149" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/b7PgqIfMKFLUfjO9yAwfDbzeIIS.jpg",Heartman: Rock and Love (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/heartman-rock-love-2026
+#EXTINF:-1 type="movie" group-title="Animation;Fantasy;Adventure;Year 2026, United States" tvg-tmdb="791523" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",Wildwood (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/wildwood-2026
+#EXTINF:-1 type="movie" group-title="History;Drama;Year 2026, South Korea" tvg-tmdb="1321179" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/3CnVA1jAA64Q3qNVAW8DekCu19b.jpg",The King's Warden (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/kings-warden-2026
+#EXTINF:-1 type="movie" group-title="Horror;Thriller;Year 2026, South Korea" tvg-tmdb="1461254" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/bOl0rJ86WWxVYlQlGttHhHuYiPQ.jpg",Salmokji: Whispering Water (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/salmokji-whispering-water-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, United Kingdom" tvg-tmdb="1086037" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/v7SiGIDOia5nSsOpMfC3KYUIjpP.jpg",Long Day's Journey Into Night (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/long-days-journey-into-night-2026
+#EXTINF:-1 type="movie" group-title="Thriller;Drama;Crime;Year 2026, Australia" tvg-tmdb="1084409" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",A Talent for Murder (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/talent-murder-2026
+#EXTINF:-1 type="movie" group-title="Adventure;Action;Year 2026" tvg-tmdb="1796104" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/cr6tn46uLEk5WgNBUcn6S87TJUF.jpg",Omega (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/omega-2026
+#EXTINF:-1 type="movie" group-title="Drama;Comedy;Year 2020, South Korea" tvg-tmdb="636282" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/uUgORsojbFCavdZHkrtogh2meT9.jpg",Best Friend (2020)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/next-door-neighbor-2020
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, Spain" tvg-tmdb="1294462" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/aMLphoNMfSyxVftCoIpnBNAYQzL.jpg",The Wedding (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/la-boda-2026
+#EXTINF:-1 type="movie" group-title="Drama;Adventure;Action;Year 2022, China" tvg-tmdb="1035274" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/mCNHcrjmTfwBDaKeF79GHVxb5BT.jpg",Tibetan Raiders (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/tibetan-raiders-2022
+#EXTINF:-1 type="movie" group-title="Drama;Mystery;Year 2026, Turkey" tvg-tmdb="1401106" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/sMaKK8HAWfyp8vOyxFWUKgSPDKg.jpg",Salvation (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/salvation-2026
+#EXTINF:-1 type="movie" group-title="Drama;Music;Year 2026, Bolivia" tvg-tmdb="1459062" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/apNxjF4eu2Oy3kqugfBgUP37C4O.jpg",The Condor Daughter (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/condor-daughter-2026
+#EXTINF:-1 type="movie" group-title="Drama;Year 2022, Czech Republic" tvg-tmdb="956616" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/4Abwpccro0v3o8WSuxQR4H3GY5A.jpg",The Ballad of Piargy (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/ballad-piargy-2022
+#EXTINF:-1 type="movie" group-title="Drama;Year 2026, Japan" tvg-tmdb="1517120" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/sykR3tfyn33YiwKbmxDoJi9vnlW.jpg",Lost Land (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/lost-land-2026
+#EXTINF:-1 type="movie" group-title="Drama;Music;Year 2026, South Africa" tvg-tmdb="1466164" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/iSviM0JDgnMW6c4SSqtyVPWDKDW.jpg",Laundry (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/laundry-2026
+#EXTINF:-1 type="movie" group-title="Fantasy;Action;Thriller;Drama;Year 2026, India" tvg-tmdb="1250502" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/pHek88ShMFFkueZ6GsrfsN0sc2L.jpg",I'm Game (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/im-game-2026
+#EXTINF:-1 type="movie" group-title="Drama;Mystery;Year 2025, China" tvg-tmdb="1464818" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/r7797stbGbTlCNNe0C1SyYTYixJ.jpg",Girl on Edge (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/girl-edge-2025
+#EXTINF:-1 type="movie" group-title="Action;Horror;Year 2023, China" tvg-tmdb="1188286" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/oDFYPAdUHY1GAbat2tn130f5Q2b.jpg",Tomb Keeper (2023)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/tomb-keeper-2023
+#EXTINF:-1 type="movie" group-title="Drama;Comedy;Year 2023, Japan" tvg-tmdb="1101734" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/9ziVr2UUvwqbjD7lf1R0sdL6DNv.jpg",Mom, Is That You?! (2023)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/mom-that-you-2023
+#EXTINF:-1 type="movie" group-title="Fantasy;Adventure;Action;Year 2023" tvg-tmdb="1114269" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/fy7vhA9hnwGe6dqvVz1P8CnXnTd.jpg",Dragon Hunting Mystery (2023)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/dragon-hunting-mystery-2023
+#EXTINF:-1 type="movie" group-title="Music;Documentary;Year 2025, South Korea" tvg-tmdb="1418965" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/lk4dADjakz6jscYkwBrBRiZw6A2.jpg",Red Velvet Happiness Diary: My Dear, ReVe1uv in Cinemas (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/red-velvet-happiness-diary-my-dear-reve1uv-cinemas-2025
+#EXTINF:-1 type="movie" group-title="Thriller;Drama;Crime;Year 2025, France" tvg-tmdb="1266816" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/nV7h24rrVi5Mr7Z8IIJzrb1TdPA.jpg",Unsubmissives (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/unsubmissives-2025
+#EXTINF:-1 type="movie" group-title="Action;Crime;Mystery;Year 2026, China" tvg-tmdb="1387772" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/Ak3DkV4tmCWWw15mLaidUMSMz58.jpg",Mastermind (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/mastermind-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2022" tvg-tmdb="1049059" tvg-logo="",Funeral (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/funeral-2022
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2024, Denmark" tvg-tmdb="1277380" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/6M8MneGc1pF9gsUuJnZxvhKiL3t.jpg",We Are Inside (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/we-inside-2024
+#EXTINF:-1 type="movie" group-title="Drama;Crime;Thriller;Year 2025, Brazil" tvg-tmdb="1270339" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/qoohRRRIH67NN7vORNeVDARr2SK.jpg",Victims of the Day (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/victims-day-2025
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2026, United States" tvg-tmdb="1629367" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/8xrokPTOltl3CdGHpZEiOR6LbJY.jpg",Summer of '94 (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/summer-94-2026
+#EXTINF:-1 type="movie" group-title="Romance;Year 2020, United States" tvg-tmdb="658060" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/AfJiGxPXTMoV7OlZVSZizCnfz6Q.jpg",Rekindling Christmas (2020)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/rekindling-christmas-2020
+#EXTINF:-1 type="movie" group-title="Comedy;Romance;Year 2025" tvg-tmdb="1593545" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/cDbSWWdKoVpYuiKUPeLHDXWJsm2.jpg",An Aspen Christmas Conspiracy (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/aspen-christmas-conspiracy-2025
+#EXTINF:-1 type="movie" group-title="Horror;Comedy;Year 2026, Canada" tvg-tmdb="1629109" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",Unholy Night (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/unholy-night-2026
+#EXTINF:-1 type="movie" group-title="Comedy;Family;Music;Year 2026" tvg-tmdb="1801852" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",Fraggle Rock: A Holiday Gift (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/fraggle-rock-holiday-gift-2026
+#EXTINF:-1 type="movie" group-title="Animation;Comedy;Family;Year 2026, United States" tvg-tmdb="1519780" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",Diary of a Wimpy Kid Christmas: The Getaway (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/diary-wimpy-kid-christmas-getaway-2026
+#EXTINF:-1 type="movie" group-title="Documentary;History;Year 2026, United States" tvg-tmdb="1732479" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",14TH (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/14th-2026
+#EXTINF:-1 type="movie" group-title="Horror;Thriller;Science Fiction;Year 2026, United States" tvg-tmdb="1400940" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",Clayface (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/clayface-2026
+#EXTINF:-1 type="movie" group-title="Comedy;Thriller;Year 2026, India" tvg-tmdb="1402181" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",Scene (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/scene-2026
+#EXTINF:-1 type="movie" group-title="Drama;Comedy;Year 2026, China" tvg-tmdb="1546855" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/y59gJxZWdiUzVcusxEH8mLKkZZw.jpg",It's OK (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/its-ok-2026
+#EXTINF:-1 type="movie" group-title="Romance;TV Movie;Fantasy;Year 2026, Canada" tvg-tmdb="1744203" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/pEEhqRKfAntp8u3wXA14HJvHfsr.jpg",A Knight to Remember (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/knight-remember-2026
+#EXTINF:-1 type="movie" group-title="TV Movie;Comedy;Romance;Year 2024, United States" tvg-tmdb="1394389" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/7xuRcFiz3P0cWD4AU33EWsWU91q.jpg",A Jar Full of Christmas (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/jar-full-christmas-2024
+#EXTINF:-1 type="movie" group-title="TV Movie;Family;Drama;Year 2022, Canada" tvg-tmdb="1015190" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/ingOTjbDkqHwsXVoOXwNWGaSK7T.jpg",A Gingerbread Christmas (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/gingerbread-christmas-2022
+#EXTINF:-1 type="movie" group-title="Family;Comedy;Year 2021, United States" tvg-tmdb="674610" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/572kONypScXTz8detAOarXGbijI.jpg",A Loud House Christmas (2021)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/loud-house-christmas-2021
+#EXTINF:-1 type="movie" group-title="Romance;Comedy;Fantasy;Year 2026, United States" tvg-tmdb="1588626" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",In a Holidaze (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/holidaze-2026
+#EXTINF:-1 type="movie" group-title="Comedy;Drama;Year 2026, United States" tvg-tmdb="1379537" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",The Gallerist (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/gallerist-2026
+#EXTINF:-1 type="movie" group-title="Action;Thriller;Year 2026, Norway" tvg-tmdb="1052577" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/xCurrNdWFxem5afCe8B1Xtx7FaX.jpg",The Nation's Gambit (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/nations-gambit-2026
+#EXTINF:-1 type="movie" group-title="TV Movie;Year 2026, United States" tvg-tmdb="1843420" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/7oxR87gdWC4L6tPJ7d0zBYuqkIU.jpg",Christmas with Snoop (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/christmas-snoop-2026
+#EXTINF:-1 type="movie" group-title="Drama;Romance;Fantasy;Animation;Year 2025, Italy" tvg-tmdb="1517117" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/is8ESjWqjdlGXV2VzVXUezVESYe.jpg",Orfeo (2025)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/orfeo-2025
+#EXTINF:-1 type="movie" group-title="Drama;Crime;Year 2026, China" tvg-tmdb="1567937" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/gT72HFCF4PBjMbNeqWpWToMkcAn.jpg",V (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/v-2026
+#EXTINF:-1 type="movie" group-title="Action;Comedy;Year 2026, South Korea" tvg-tmdb="1307247" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/hEVvM123dyBtc4E7cHefZDLbNUX.jpg",OK! Madam: Bon Voyage (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/ok-madam-bon-voyage-2026
+#EXTINF:-1 type="movie" group-title="Drama;Thriller;Mystery;Fantasy;Year 2027, Venezuela" tvg-tmdb="1379747" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/nP8Z4R2vMWPiRrf9O0rGjTfz283.jpg",Death Has No Master (2027)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/death-has-no-master-2027
+#EXTINF:-1 type="movie" group-title="Romance;Comedy;Year 2022, India" tvg-tmdb="1033866" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/mx2S3ofW9HP6GeMKt53lQ4NSwWr.jpg",Urvasivo Rakshasivo (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/urvasivo-rakshasivo-2022
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2026, Mexico" tvg-tmdb="1841173" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",Marcos: Another World Is Possible (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/marcos-another-world-possible-2026
+#EXTINF:-1 type="movie" group-title="Thriller;Year 2022, India" tvg-tmdb="982447" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/g0YqbcgM14hRJPLdIfLXQjunyRk.jpg",Dongalunnaru Jagratha (2022)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/dongalunnaru-jagratha-2022
+#EXTINF:-1 type="movie" group-title="Comedy;Year 2026, United States" tvg-tmdb="1818957" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",Gianmarco Soresi: God Forbid (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/gianmarco-soresi-god-forbid-2026
+#EXTINF:-1 type="movie" group-title="Romance;Year 2024, United States" tvg-tmdb="1368265" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/sdInQ4ADIqgRrj4ByjUt0xy9pBh.jpg",A Christmas of Wonders (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/christmas-wonders-2024
+#EXTINF:-1 type="movie" group-title="Romance;Comedy;Year 2026, Japan" tvg-tmdb="1591961" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",My Crazy Feminist Girlfriend (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/my-crazy-feminist-girlfriend-2026
+#EXTINF:-1 type="movie" group-title="Romance;Family;TV Movie;Year 2026" tvg-tmdb="1771047" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/2dSl2lGLY4xK26uke4Ofh1PFuQ1.jpg",A Match for Mr. Christmas (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/match-mr-christmas-2026
+#EXTINF:-1 type="movie" group-title="TV Movie;Comedy;Drama;Romance;Year 2023, Canada" tvg-tmdb="1132182" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/qKvruyv6B5tradQhVQw35lv6Gqq.jpg",A Christmas for the Ages (2023)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/christmas-ages-2023
+#EXTINF:-1 type="movie" group-title="TV Movie;Drama;Romance;Year 2019, United States" tvg-tmdb="656180" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/eT1Q4LgcCaAfPRsSX6fsXEGdTPS.jpg",A Beauty & the Beast Christmas (2019)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/beauty-beast-christmas-2019
+#EXTINF:-1 type="movie" group-title="History;Documentary;War;Year 2026, United States" tvg-tmdb="1700532" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/4fN1aXoxjwY0HClCuT6eNynPmLJ.jpg",10 Good Men (2026)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/10-good-men-2026
+#EXTINF:-1 type="movie" group-title="Documentary;Year 2024, United States" tvg-tmdb="1093379" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/58laDjeJTwPEOhViu0SmAHXiRha.jpg",William Shatner: You Can Call Me Bill (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/william-shatner-you-can-call-me-bill-2024
+#EXTINF:-1 type="movie" group-title="Drama;Year 2024, France" tvg-tmdb="1096805" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_best_face/7gFANbx2mOaj1W2oYm0YvARYjBb.jpg",My Place is Here (2024)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referrer=https://playcdn.de/
+https://iptvroom.points-tv.my.idgo/ok/my-place-here-2024
